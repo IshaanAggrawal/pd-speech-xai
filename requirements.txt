@@ -1,0 +1,10 @@
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+shap>=0.44          # SHAP explanations (falls back to permutation importance if missing)
+xgboost>=2.0        # optional model
+torch>=2.1          # CNN + Grad-CAM (scripts/04 only)
+praat-parselmouth>=0.4.3  # optional: clinical-standard jitter/shimmer/HNR (--praat)
+soundfile>=0.12     # optional: more audio formats
